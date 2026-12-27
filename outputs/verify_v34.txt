@@ -1,0 +1,5 @@
+Assisted VGP, components (size: count) {4: 4, 6: 6, 1: 12}
+Gauge exponents in powers of i, flag/target/ancilla order:
+0000222222222222020020220200003322110033002222000022000000000000
+Unassisted bases with a frustrated triangle by flag rank {0: 3, 1: 180, 2: 3360, 3: 23040, 4: 49152}
+PASS: 75735 of 75735 unassisted bases fail VGP.

@@ -1,0 +1,7 @@
+Assisted component sizes: [16, 16, 16, 16, 16, 16, 16, 16]
+D exponents (powers of i, in ascending index order):
+00000000000000000000000000000000000033330000333300003333000033330002000200020002000200020002000200313302003133020031330200313302
+Remaining flip spaces: 200
+Direct basis checks: 2391 {3: 2301, 4: 90}
+Excluded by triangle lemma: 4920384
+All 4922775 unassisted bases excluded.

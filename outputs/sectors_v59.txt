@@ -1,0 +1,17 @@
+Five qubits
+sector 0 labels 4 cycle generator I VGP axes XYZ
+sector 1 labels 3 cycle generator X VGP axes YZ
+sector 2 labels 3 cycle generator Y VGP axes XZ
+sector 3 labels 3 cycle generator Z VGP axes XY
+sector 13 labels 1 cycle generator I VGP axes XYZ
+sector 14 labels 1 cycle generator I VGP axes XYZ
+sector 15 labels 1 cycle generator I VGP axes XYZ
+All three fixed axes fail globally. Bell measurement passes.
+Six qubits
+sector (0, 0) labels 8 cycle generator Z VGP axes XY
+sector (1, 0) labels 8 cycle generator X VGP axes YZ
+sector (0, 1) labels 8 cycle generator Z VGP axes XY
+sector (1, 1) labels 8 cycle generator Y VGP axes XZ
+All three fixed axes fail globally. Bell measurement passes.
+Singleton counterexample
+Three incompatible lines, yet the computational basis and the Bell basis both pass.

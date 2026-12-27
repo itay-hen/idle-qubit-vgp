@@ -1,0 +1,4 @@
+Clifford bases 4922775
+Frustrated triangle 4922685
+Frustrated square with no frustrated triangle 90
+All bases excluded.
